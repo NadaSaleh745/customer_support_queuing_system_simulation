@@ -1,0 +1,12 @@
+Metric,Value
+Average waiting time,0.0167
+Maximum waiting time,1.0
+Average service time,6.4139
+Average time in system,6.4306
+Probability customer wait,0.0167
+Average time of those who wait,1.0
+Average time customer spends in system,6.4306
+Server utilization,0.6872
+Throughput,0.75
+Idle time (total),1059.0
+Agents busy time (total),2309.0
